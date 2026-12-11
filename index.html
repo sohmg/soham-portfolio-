@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soham Bera | Portfolio</title>
+  <style>
+    :root {
+      --forest: #244b3b;
+      --sage: #dce8dc;
+      --cream: #f7f7f1;
+      --ink: #202820;
+      --muted: #667267;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--white);
+      border-bottom: 1px solid #e5e9e1;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav {
+      max-width: 1050px;
+      margin: auto;
+      padding: 16px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+    .logo { color: var(--forest); font-weight: 700; font-size: 1.15rem; }
+    nav ul { display: flex; list-style: none; gap: 22px; flex-wrap: wrap; }
+    nav a { color: var(--ink); text-decoration: none; font-size: .92rem; }
+    nav a:hover { color: var(--forest); }
+    main { max-width: 1050px; margin: auto; padding: 0 22px; }
+    .hero {
+      padding: 92px 0 76px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 35px;
+      align-items: center;
+    }
+    .eyebrow {
+      color: var(--forest);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 1.08; margin: 12px 0 18px; }
+    h1 span { color: var(--forest); }
+    .intro { color: var(--muted); max-width: 600px; font-size: 1.08rem; }
+    .hero-card {
+      background: var(--sage);
+      border-radius: 18px;
+      padding: 30px;
+      border: 1px solid #cbdacb;
+    }
+    .hero-card strong { display: block; color: var(--forest); font-size: 1.05rem; margin-bottom: 8px; }
+    .hero-card p { color: #46564a; font-size: .95rem; }
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      background: var(--forest);
+      color: white;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 7px;
+      font-weight: 700;
+    }
+    section { padding: 54px 0; border-top: 1px solid #e2e7df; }
+    .section-label { color: var(--forest); text-transform: uppercase; letter-spacing: 1.4px; font-size: .78rem; font-weight: 700; }
+    h2 { font-size: 2rem; margin: 7px 0 22px; }
+    .about-text { max-width: 780px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      background: var(--white);
+      border: 1px solid #e4e9e1;
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card h3 { color: var(--forest); font-size: 1.08rem; margin-bottom: 9px; }
+    .card p { color: var(--muted); font-size: .94rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag {
+      background: var(--sage);
+      color: var(--forest);
+      border-radius: 20px;
+      padding: 8px 14px;
+      font-size: .9rem;
+      font-weight: 600;
+    }
+    .goal {
+      background: var(--forest);
+      color: white;
+      padding: 28px;
+      border-radius: 14px;
+    }
+    .goal p { color: #e1ebe2; max-width: 800px; }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    footer a { color: var(--forest); font-weight: 700; text-decoration: none; }
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      nav ul { gap: 12px 17px; }
+      .hero { grid-template-columns: 1fr; padding: 62px 0 48px; }
+      .grid { grid-template-columns: 1fr; }
+      section { padding: 42px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Soham Bera</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#goals">Goals</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Computer Science Student · REVA University</p>
+        <h1>Hi, I'm <span>Soham.</span></h1>
+        <p class="intro">I'm a third-semester Computer Science and Engineering student interested in software development, cloud computing and cybersecurity.</p>
+        <a class="button" href="#projects">Explore my work</a>
+      </div>
+      <div class="hero-card">
+        <strong>Currently learning and building</strong>
+        <p>Developing my programming and problem-solving skills through coursework, coding practice and technical activities.</p>
+        <br>
+        <strong>AWS Student Builder Group</strong>
+        <p>Technical Core Member at REVA University.</p>
+      </div>
+    </div>
+
+    <section id="about">
+      <p class="section-label">A little about me</p>
+      <h2>About Me</h2>
+      <p class="about-text">I am pursuing my B.Tech in Computer Science and Engineering at REVA University, Bengaluru. I use GitHub to organise and showcase my programming work. Through coursework, personal practice and student technical communities, I am working to strengthen my foundations in computer science and grow as a developer.</p>
+    </section>
+
+    <section id="projects">
+      <p class="section-label">What I've worked on</p>
+      <h2>Activities & Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Hello World Repository</h3>
+          <p>A place to organise my programming work while practising version control, commits and repository management using GitHub.</p>
+        </article>
+        <article class="card">
+          <h3>Pair Programming</h3>
+          <p>As a Technical Core Member of the AWS Student Builder Group, I take part in student technical activities and explore cloud technologies.</p>
+        </article>
+        <article class="card">
+          <h3>LeetCode Solutions</h3>
+          <p>A GitHub repository documenting eight Java solutions covering array and string problems and basic algorithms.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <p class="section-label">Tools & technologies</p>
+      <h2>Skills I'm Developing</h2>
+      <div class="tags">
+        <span class="tag">C Programming</span>
+        <span class="tag">Java</span>
+        <span class="tag">Python</span>
+        <span class="tag">Git & GitHub</span>
+        <span class="tag">Problem Solving</span>
+        <span class="tag">Data Structures & Algorithms</span>
+        <span class="tag">Cloud Computing Fundamentals</span>
+      </div>
+    </section>
+
+    <section id="goals">
+      <p class="section-label">What's next</p>
+      <h2>Career & Learning Goals</h2>
+      <div class="goal">
+        <p>My goal is to strengthen my knowledge of data structures and algorithms, improve my problem-solving abilities and gain practical experience in software development and cloud computing. I plan to keep building projects, solving programming problems, exploring AWS technologies and documenting my progress.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <p class="section-label">Find me online</p>
+      <h2>Contact & Coding</h2>
+      <div class="card">
+        <h3>GitHub</h3>
+        <p>Explore my repositories and follow my learning journey.</p>
+        <a class="button" href="https://github.com/sohmg" target="_blank" rel="noopener noreferrer">Visit my GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Soham Bera · R25EF267 · Built as my personal portfolio</p>
+  </footer>
+</body>
+</html>
